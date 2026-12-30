@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="zd-cloud-grad" x1="12%" y1="55%" x2="92%" y2="48%">
+      <stop offset="0%" stop-color="#FF5A36" />
+      <stop offset="32%" stop-color="#FF6B35" />
+      <stop offset="68%" stop-color="#D62839" />
+      <stop offset="100%" stop-color="#7B2CBF" />
+    </linearGradient>
+    <filter id="zd-soft-glow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#7B2CBF" flood-opacity="0.18" />
+    </filter>
+  </defs>
+
+  <path d="M 136,336
+           H 288
+           M 326,336
+           H 346
+           M 384,336
+           H 404
+           A 56,56 0 0,0 404,224
+           A 48,48 0 0,0 398,224
+           A 96,96 0 0,0 218,196
+           A 66,66 0 0,0 136,256
+           A 42,42 0 0,0 136,336" fill="none" stroke="url(#zd-cloud-grad)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" filter="url(#zd-soft-glow)" />
+</svg>

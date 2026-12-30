@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=ZebiDrive
+Comment=Cliente nativo local-first de Google Drive para Linux
+Exec=zebidrive-ui
+Icon=folder-sync
+Terminal=false
+Categories=Network;FileTransfer;Utility;
+StartupNotify=false
