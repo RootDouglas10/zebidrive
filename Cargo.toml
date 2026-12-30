@@ -12,5 +12,21 @@ members = [
 version = "0.1.0"
 edition = "2021"
 license = "MPL-2.0"
-authors = ["Zebi Launcher Contributors"]
+authors = ["RootDouglas10"]
+repository = "https://github.com/RootDouglas10/zebidrive"
 description = "Native, local-first Google Drive desktop client for Linux"
+
+[workspace.dependencies]
+base64 = "0.22"
+clap = { version = "4", features = ["derive", "env"] }
+dirs = "5"
+open = "5"
+rand = "0.8"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+thiserror = "1"
+tokio = { version = "1", features = ["full"] }
+url = "2"

@@ -5,3 +5,4 @@
 *.db-shm
 *.db-wal
 .vscode/
+client_secret*.json
