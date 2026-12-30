@@ -1,0 +1,16 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/zebidrive-api",
+    "crates/zebidrive-core",
+    "crates/zebidrive-daemon",
+    "crates/zebidrive-cli",
+    "crates/zebidrive-ui",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MPL-2.0"
+authors = ["Zebi Launcher Contributors"]
+description = "Native, local-first Google Drive desktop client for Linux"
