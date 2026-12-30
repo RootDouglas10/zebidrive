@@ -44,7 +44,7 @@ pub fn default_state_db_path() -> Result<PathBuf> {
 }
 
 pub struct StateDb {
-    conn: Connection,
+    pub(crate) conn: Connection,
     path: PathBuf,
 }
 

@@ -1,6 +1,7 @@
 pub mod db;
 pub mod hash;
 pub mod indexer;
+pub mod queue;
 
 use thiserror::Error;
 
