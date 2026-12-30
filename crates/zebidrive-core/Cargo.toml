@@ -7,4 +7,9 @@ authors.workspace = true
 repository.workspace = true
 
 [dependencies]
+dirs.workspace = true
+md-5.workspace = true
 rusqlite.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+zebidrive-api = { path = "../zebidrive-api" }

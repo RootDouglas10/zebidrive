@@ -27,6 +27,12 @@ pub enum ApiError {
     #[error("Error en autenticación OAuth: {0}")]
     OAuth(String),
 
+    #[error("Error accediendo al llavero del sistema: {0}")]
+    Keyring(String),
+
+    #[error("Operación no válida: {0}")]
+    InvalidOperation(String),
+
     #[error("Google Drive API devolvió un error (HTTP {status}): {message}")]
     ApiResponse { status: u16, message: String },
 }
